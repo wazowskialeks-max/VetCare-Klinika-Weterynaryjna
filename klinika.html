@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O klinice – VetCare Wrocław</title>
+<meta name="description" content="Poznaj klinikę weterynaryjną VetCare – naszą historię, zespół lekarzy i wartości, którymi się kierujemy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Przejdź do treści</a>
+<button class="contrast-toggle" id="contrastToggle" aria-label="Tryb wysokiego kontrastu"><span aria-hidden="true">◐</span></button>
+
+<nav class="navbar" id="navbar" role="navigation" aria-label="Nawigacja główna">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="VetCare – strona główna">
+      <span class="logo-paw" aria-hidden="true">🐾</span>
+      <div class="nav-logo-text">
+        <span class="logo-vet">VetCare</span>
+        <span class="logo-care">Klinika Weterynaryjna</span>
+      </div>
+    </a>
+    <ul class="nav-menu" id="navMenu" role="menubar">
+      <li role="none"><a href="index.html" class="nav-link" role="menuitem">Główna</a></li>
+      <li class="nav-dropdown" role="none">
+        <a href="uslugi.html" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Usługi <span class="arrow" aria-hidden="true">▾</span></a>
+        <ul class="dropdown-menu" role="menu">
+          <li role="none"><a href="uslugi.html" role="menuitem">Wszystkie usługi</a></li>
+          <li role="none"><a href="uslugi.html?type=profilaktyka" role="menuitem">Profilaktyka</a></li>
+          <li role="none"><a href="uslugi.html?type=chirurgia" role="menuitem">Chirurgia</a></li>
+          <li role="none"><a href="uslugi.html?type=diagnostyka" role="menuitem">Diagnostyka</a></li>
+        </ul>
+      </li>
+      <li role="none"><a href="klinika.html" class="nav-link active" role="menuitem">O klinice</a></li>
+      <li role="none"><a href="galeria.html" class="nav-link" role="menuitem">Galeria</a></li>
+      <li role="none"><a href="kontakt.html" class="nav-link" role="menuitem">Kontakt</a></li>
+      <li role="none"><a href="rejestracja.html" class="nav-link" role="menuitem" style="background:var(--green-light);color:#fff;border-radius:50px;padding:0.4rem 1rem;">Umów wizytę</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="navMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ABOUT HERO -->
+<section class="about-hero" aria-label="Nagłówek strony O klinice">
+  <div class="about-hero-content">
+    <nav aria-label="Ścieżka nawigacji">
+      <p class="page-breadcrumb"><a href="index.html">Główna</a> / O klinice</p>
+    </nav>
+    <h1 class="page-title" style="color:var(--white)">Kim <em style="font-style:italic;color:var(--teal-light)">jesteśmy</em></h1>
+  </div>
+</section>
+
+<main id="main-content">
+
+<!-- MISSION -->
+<section class="about-mission" aria-labelledby="mission-heading">
+  <div class="container">
+    <div class="about-mission-grid">
+      <div class="about-mission-text fade-in">
+        <p class="section-eyebrow" style="text-align:left">Nasza historia</p>
+        <h2 id="mission-heading">Ponad 12 lat pasji<br>do <em>zdrowia zwierząt</em></h2>
+        <span class="gold-line left"></span>
+        <p>VetCare powstało we Wrocławiu w 2012 roku. Założyła ją dr Magdalena Kowalska – wrocławianka z wieloletnią pasją do weterynarii i miłością do zwierząt. Idea była prosta: każde zwierzę zasługuje na profesjonalną, troskliwą i dostępną opiekę weterynaryjną.</p>
+        <p>Dziś VetCare to nowoczesna klinika weterynaryjna z zespołem 8 lekarzy specjalistów, obsługująca ponad 15 000 pacjentów rocznie. Dysponujemy własnym laboratorium, salą operacyjną, gabinetami USG i RTG cyfrowego oraz oddziałem pooperacyjnym.</p>
+        <p>Specjalizujemy się w leczeniu psów, kotów, królików i gryzoni. Nasz team regularnie uczestniczy w krajowych i europejskich konferencjach weterynaryjnych, stale podnosząc kwalifikacje.</p>
+        <a href="kontakt.html" class="btn-green" style="margin-top:1rem">Skontaktuj się z nami</a>
+      </div>
+      <div class="about-mission-img fade-in">
+        <img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Lekarz weterynarii dr Magdalena Kowalska podczas badania psa" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values-section" aria-labelledby="values-heading">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow light">Co nas wyróżnia</p>
+      <h2 class="section-title light" id="values-heading">Nasze <em>wartości</em></h2>
+      <span class="gold-line"></span>
+    </div>
+    <div class="values-grid">
+      <div class="value-item fade-in">
+        <span class="value-icon" aria-hidden="true">🏆</span>
+        <h3 class="value-title">Doskonałość</h3>
+        <p class="value-desc">Każda wizyta, każdy zabieg i każda diagnoza – wszystko wykonujemy z najwyższą starannością. Nie ma dla nas „wystarczająco dobrego". Inwestujemy w najnowocześniejszy sprzęt i ciągłe dokształcanie naszego zespołu.</p>
+      </div>
+      <div class="value-item fade-in">
+        <span class="value-icon" aria-hidden="true">❤️</span>
+        <h3 class="value-title">Troska i empatia</h3>
+        <p class="value-desc">Rozumiemy, że wizyta u weterynarza jest stresująca zarówno dla zwierzęcia, jak i dla właściciela. Podchodzimy do każdego pacjenta z cierpliwością, spokojem i prawdziwą troską – jak do członka naszej rodziny.</p>
+      </div>
+      <div class="value-item fade-in">
+        <span class="value-icon" aria-hidden="true">🔬</span>
+        <h3 class="value-title">Nowoczesna diagnostyka</h3>
+        <p class="value-desc">Inwestujemy w najnowszy sprzęt diagnostyczny: cyfrowe RTG, USG wysokiej rozdzielczości, własne laboratorium z szybkimi wynikami. Dzięki temu możemy szybko i trafnie diagnozować choroby i dobierać optymalne leczenie.</p>
+      </div>
+      <div class="value-item fade-in">
+        <span class="value-icon" aria-hidden="true">🤝</span>
+        <h3 class="value-title">Partnerstwo z właścicielem</h3>
+        <p class="value-desc">Wierzymy, że właściciel jest najważniejszą osobą w procesie leczenia. Zawsze szczegółowo tłumaczymy diagnozę, plan leczenia i zalecenia. Jesteśmy dostępni pod telefonem w razie pytań i niepokojących objawów.</p>
+      </div>
+      <div class="value-item fade-in">
+        <span class="value-icon" aria-hidden="true">🌱</span>
+        <h3 class="value-title">Profilaktyka przede wszystkim</h3>
+        <p class="value-desc">Lepiej zapobiegać niż leczyć – to nasze motto. Aktywnie promujemy regularne badania kontrolne, szczepienia i zdrowy styl życia zwierząt. Profilaktyka to inwestycja w długie i zdrowe życie Twojego pupila.</p>
+      </div>
+      <div class="value-item fade-in">
+        <span class="value-icon" aria-hidden="true">📞</span>
+        <h3 class="value-title">Dostępność 7/7</h3>
+        <p class="value-desc">Zdrowie nie zna dni wolnych. Przyjmujemy od poniedziałku do niedzieli, a w nagłych przypadkach jesteśmy dostępni całą dobę. Oferujemy dyżur telefoniczny SOS dla naszych stałych pacjentów.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team-section" id="team" aria-labelledby="team-heading">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Poznaj nas</p>
+      <h2 class="section-title" id="team-heading">Nasz <em>zespół</em></h2>
+      <span class="gold-line"></span>
+      <p class="section-desc">Doświadczeni lekarze weterynarii z pasją do zwierząt i nieustanną chęcią doskonalenia umiejętności.</p>
+    </div>
+
+    <div class="team-grid">
+      <article class="doctor-card fade-in">
+        <div class="doctor-img">
+          <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Zdjęcie dr Magdaleny Kowalskiej, założycielki VetCare" loading="lazy">
+        </div>
+        <div class="doctor-body">
+          <h3 class="doctor-name">Dr Magdalena Kowalska</h3>
+          <p class="doctor-spec">Założycielka · Chirurgia i interna</p>
+          <p style="font-size:0.82rem;color:var(--mid-grey);margin-top:0.5rem;">18 lat doświadczenia. Absolwentka Wydziału Medycyny Weterynaryjnej UWr. Specjalizuje się w chirurgii tkanek miękkich i chorób wewnętrznych psów i kotów.</p>
+        </div>
+      </article>
+
+      <article class="doctor-card fade-in">
+        <div class="doctor-img">
+          <img src="https://images.pexels.com/photos/6749773/pexels-photo-6749773.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Zdjęcie dr Piotra Nowaka, specjalisty chirurgii" loading="lazy">
+        </div>
+        <div class="doctor-body">
+          <h3 class="doctor-name">Dr Piotr Nowak</h3>
+          <p class="doctor-spec">Chirurgia ortopedyczna</p>
+          <p style="font-size:0.82rem;color:var(--mid-grey);margin-top:0.5rem;">12 lat doświadczenia w chirurgii ortopedycznej. Leczył ponad 2000 przypadków ortopedycznych. Uczestnik kongresów weterynaryjnych w Europie.</p>
+        </div>
+      </article>
+
+      <article class="doctor-card fade-in">
+        <div class="doctor-img">
+          <img src="https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Zdjęcie dr Anny Wójcik, specjalistki dermatologii" loading="lazy">
+        </div>
+        <div class="doctor-body">
+          <h3 class="doctor-name">Dr Anna Wójcik</h3>
+          <p class="doctor-spec">Dermatologia i alergia</p>
+          <p style="font-size:0.82rem;color:var(--mid-grey);margin-top:0.5rem;">Specjalistka chorób skóry i alergii u psów i kotów. Prowadzi badania nad nowoczesnymi metodami leczenia dermatoz. 9 lat doświadczenia.</p>
+        </div>
+      </article>
+
+      <article class="doctor-card fade-in">
+        <div class="doctor-img">
+          <img src="https://images.pexels.com/photos/5668762/pexels-photo-5668762.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Zdjęcie dr Tomasza Zielińskiego, specjalisty diagnostyki" loading="lazy">
+        </div>
+        <div class="doctor-body">
+          <h3 class="doctor-name">Dr Tomasz Zieliński</h3>
+          <p class="doctor-spec">Diagnostyka obrazowa</p>
+          <p style="font-size:0.82rem;color:var(--mid-grey);margin-top:0.5rem;">Ekspert USG i RTG cyfrowego. Ponad 10 lat doświadczenia w diagnostyce obrazowej małych zwierząt. Certyfikowany sonografista weterynaryjny.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats-section" aria-label="Osiągnięcia kliniki">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <span class="stat-number">15 000+</span>
+        <p class="stat-label">Leczonych pacjentów</p>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number">12</span>
+        <p class="stat-label">Lat na rynku</p>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number">8</span>
+        <p class="stat-label">Lekarzy specjalistów</p>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number">98%</span>
+        <p class="stat-label">Zadowolonych klientów</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-labelledby="cta-about-heading">
+  <div class="cta-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content fade-in">
+      <p class="section-eyebrow light">Dołącz do naszej rodziny</p>
+      <h2 class="cta-title" id="cta-about-heading">Zaufaj nam opiekę<br>nad Twoim <em>pupilem</em></h2>
+      <p class="cta-desc">Umów pierwszą wizytę i przekonaj się, czym różni się VetCare od innych klinik.</p>
+      <div class="cta-buttons">
+        <a href="rejestracja.html" class="btn-green">📅 Umów wizytę online</a>
+        <a href="kontakt.html" class="btn-outline-white">Napisz do nas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span style="font-size:1.8rem" aria-hidden="true">🐾</span>
+          <div>
+            <span style="font-family:var(--font-display);font-size:1.4rem;color:var(--white);font-weight:600;">VetCare</span>
+            <span style="display:block;font-size:0.6rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--teal-light);">Klinika Weterynaryjna</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Profesjonalna opieka weterynaryjna we Wrocławiu od 2012 roku.</p>
+        <nav aria-label="Media społecznościowe"><ul class="social-links">
+          <li><a href="#" class="social-link" aria-label="Facebook VetCare"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+          <li><a href="#" class="social-link" aria-label="Instagram VetCare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+        </ul></nav>
+      </div>
+      <nav class="footer-col" aria-label="Usługi"><h4>Usługi</h4><ul><li><a href="uslugi.html">Wizyta ogólna</a></li><li><a href="uslugi.html">Szczepienia</a></li><li><a href="uslugi.html">Chirurgia</a></li><li><a href="uslugi.html">Diagnostyka</a></li></ul></nav>
+      <nav class="footer-col" aria-label="Klinika"><h4>Klinika</h4><ul><li><a href="klinika.html">O klinice</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="rejestracja.html">Umów wizytę</a></li></ul></nav>
+      <address class="footer-col footer-contact" style="font-style:normal;"><h4>Kontakt</h4><ul><li>📍 ul. Świdnicka 22, Wrocław</li><li>📞 <a href="tel:+48713456789" style="color:rgba(255,255,255,0.55)">+48 71 345 67 89</a></li><li>✉️ <a href="mailto:kontakt@vetcare.pl" style="color:rgba(255,255,255,0.55)">kontakt@vetcare.pl</a></li><li>🕐 Pn–Pt: 8:00–20:00</li></ul></address>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VetCare Klinika Weterynaryjna. Wszelkie prawa zastrzeżone.</p>
+      <ul class="footer-links"><li><a href="#">Polityka prywatności</a></li><li><a href="#">Regulamin</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Umów wizytę – VetCare Klinika Weterynaryjna</title>
+<meta name="description" content="Zarezerwuj wizytę w klinice VetCare online. Szybka, łatwa rejestracja 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Appointment-specific styles */
+  .appointment-section {
+    padding: calc(var(--nav-height) + 3rem) 0 6rem;
+    background: var(--off-white);
+    min-height: 100vh;
+  }
+  .appointment-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: start;
+  }
+  .appointment-info {
+    position: sticky;
+    top: calc(var(--nav-height) + 2rem);
+  }
+  .appointment-info h1 {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 400;
+    color: var(--green-dark);
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+  }
+  .appointment-info h1 em { font-style: italic; color: var(--green-light); }
+  .appointment-info p { font-size: 0.93rem; color: var(--mid-grey); margin-bottom: 1rem; }
+  .appointment-benefits { margin: 2rem 0; }
+  .benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.88rem;
+    color: var(--dark);
+  }
+  .benefit-icon {
+    width: 36px; height: 36px;
+    background: var(--cream);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem; flex-shrink: 0;
+  }
+  .appointment-form-box {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-md);
+    border: 1.5px solid var(--border);
+  }
+  .appointment-form-box h2 {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    color: var(--green-dark);
+    margin-bottom: 0.5rem;
+  }
+  .appointment-form-box > p {
+    font-size: 0.87rem;
+    color: var(--mid-grey);
+    margin-bottom: 2rem;
+  }
+  .step-indicator {
+    display: flex;
+    gap: 0;
+    margin-bottom: 2rem;
+  }
+  .step {
+    flex: 1;
+    text-align: center;
+    padding: 0.75rem 0.5rem;
+    background: var(--cream);
+    border: 1.5px solid var(--border);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--mid-grey);
+    position: relative;
+  }
+  .step:first-child { border-radius: 8px 0 0 8px; }
+  .step:last-child { border-radius: 0 8px 8px 0; }
+  .step.active { background: var(--green-dark); color: var(--white); border-color: var(--green-dark); }
+  .step.done { background: var(--green-light); color: var(--white); border-color: var(--green-light); }
+  .form-section-title {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    color: var(--green-dark);
+    margin: 1.5rem 0 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1.5px solid var(--border);
+  }
+  .time-slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  .time-slot {
+    padding: 0.6rem;
+    text-align: center;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--dark);
+    background: var(--off-white);
+    transition: var(--transition);
+    min-height: 40px;
+  }
+  .time-slot:hover { border-color: var(--green-light); color: var(--green-mid); background: var(--cream); }
+  .time-slot.selected { background: var(--green-dark); color: var(--white); border-color: var(--green-dark); }
+  .time-slot.unavailable { opacity: 0.4; cursor: not-allowed; text-decoration: line-through; }
+  .summary-box {
+    background: var(--cream);
+    border-radius: 10px;
+    padding: 1.5rem;
+    border: 1.5px solid var(--border);
+    margin-bottom: 1.5rem;
+  }
+  .summary-box h3 { font-family: var(--font-display); font-size: 1rem; color: var(--green-dark); margin-bottom: 1rem; }
+  .summary-row { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.5rem; }
+  .summary-row span:first-child { color: var(--mid-grey); }
+  .summary-row span:last-child { color: var(--dark); font-weight: 600; }
+  @media (max-width: 900px) {
+    .appointment-grid { grid-template-columns: 1fr; }
+    .appointment-info { position: static; }
+    .time-slots { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 480px) {
+    .time-slots { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Przejdź do treści</a>
+<button class="contrast-toggle" id="contrastToggle" aria-label="Tryb wysokiego kontrastu"><span aria-hidden="true">◐</span></button>
+
+<nav class="navbar" id="navbar" role="navigation" aria-label="Nawigacja główna">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="VetCare – strona główna">
+      <span class="logo-paw" aria-hidden="true">🐾</span>
+      <div class="nav-logo-text">
+        <span class="logo-vet">VetCare</span>
+        <span class="logo-care">Klinika Weterynaryjna</span>
+      </div>
+    </a>
+    <ul class="nav-menu" id="navMenu" role="menubar">
+      <li role="none"><a href="index.html" class="nav-link" role="menuitem">Główna</a></li>
+      <li class="nav-dropdown" role="none">
+        <a href="uslugi.html" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Usługi <span class="arrow" aria-hidden="true">▾</span></a>
+        <ul class="dropdown-menu" role="menu">
+          <li role="none"><a href="uslugi.html" role="menuitem">Wszystkie usługi</a></li>
+          <li role="none"><a href="uslugi.html?type=profilaktyka" role="menuitem">Profilaktyka</a></li>
+          <li role="none"><a href="uslugi.html?type=chirurgia" role="menuitem">Chirurgia</a></li>
+          <li role="none"><a href="uslugi.html?type=diagnostyka" role="menuitem">Diagnostyka</a></li>
+        </ul>
+      </li>
+      <li role="none"><a href="klinika.html" class="nav-link" role="menuitem">O klinice</a></li>
+      <li role="none"><a href="galeria.html" class="nav-link" role="menuitem">Galeria</a></li>
+      <li role="none"><a href="kontakt.html" class="nav-link" role="menuitem">Kontakt</a></li>
+      <li role="none"><a href="rejestracja.html" class="nav-link active" role="menuitem" style="background:var(--green-light);color:#fff;border-radius:50px;padding:0.4rem 1rem;">Umów wizytę</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="navMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+</nav>
+
+<main id="main-content">
+<section class="appointment-section" aria-labelledby="appointment-heading">
+  <div class="container">
+    <div class="appointment-grid">
+
+      <!-- INFO PANEL -->
+      <aside class="appointment-info fade-in" aria-label="Informacje o wizycie">
+        <nav aria-label="Ścieżka nawigacji">
+          <p class="page-breadcrumb" style="color:var(--mid-grey);margin-bottom:1rem;">
+            <a href="index.html">Główna</a> / Rejestracja wizyty
+          </p>
+        </nav>
+        <p class="section-eyebrow" style="text-align:left">Rejestracja online</p>
+        <h1 id="appointment-heading">Umów wizytę<br>w <em>VetCare</em></h1>
+        <span class="gold-line left"></span>
+        <p>Zarejestruj się online w kilka minut. Potwierdzenie wizyty wyślemy SMS-em i e-mailem. W nagłych przypadkach zadzwoń bezpośrednio.</p>
+        <p><strong style="color:var(--green-dark)">Tel. SOS: <a href="tel:+48501234567" style="color:var(--green-light)">+48 501 234 567</a></strong></p>
+
+        <div class="appointment-benefits" role="list">
+          <div class="benefit-item" role="listitem">
+            <div class="benefit-icon" aria-hidden="true">⚡</div>
+            <span>Szybka rejestracja – zajmuje mniej niż 3 minuty</span>
+          </div>
+          <div class="benefit-item" role="listitem">
+            <div class="benefit-icon" aria-hidden="true">📱</div>
+            <span>Potwierdzenie SMS i e-mail natychmiast po rejestracji</span>
+          </div>
+          <div class="benefit-item" role="listitem">
+            <div class="benefit-icon" aria-hidden="true">🔄</div>
+            <span>Bezpłatne odwołanie lub zmiana terminu do 24h przed wizytą</span>
+          </div>
+          <div class="benefit-item" role="listitem">
+            <div class="benefit-icon" aria-hidden="true">🏥</div>
+            <span>Wizyta u wybranego przez Ciebie lekarza specjalisty</span>
+          </div>
+          <div class="benefit-item" role="listitem">
+            <div class="benefit-icon" aria-hidden="true">📋</div>
+            <span>Dostęp do historii wizyt i wyników badań online</span>
+          </div>
+        </div>
+
+        <div style="background:var(--green-dark);border-radius:var(--radius);padding:1.5rem;margin-top:1.5rem;">
+          <p style="color:var(--teal-light);font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.5rem;">🚨 Nagły przypadek?</p>
+          <p style="color:rgba(255,255,255,0.8);font-size:0.88rem;line-height:1.6;">Jeśli Twoje zwierzę wymaga natychmiastowej pomocy, zadzwoń pod numer SOS. Nie czekaj na rejestrację online.</p>
+          <a href="tel:+48501234567" class="btn-outline-white" style="margin-top:1rem;display:inline-flex;">📞 +48 501 234 567</a>
+        </div>
+      </aside>
+
+      <!-- APPOINTMENT FORM -->
+      <div class="appointment-form-box fade-in">
+        <h2>Formularz rejestracji wizyty</h2>
+        <p>Wypełnij poniższy formularz. Pola oznaczone <strong>*</strong> są obowiązkowe.</p>
+
+        <!-- STEP INDICATOR -->
+        <div class="step-indicator" role="list" aria-label="Postęp rejestracji">
+          <div class="step active" role="listitem" aria-current="step">1. Dane</div>
+          <div class="step" role="listitem">2. Usługa</div>
+          <div class="step" role="listitem">3. Termin</div>
+          <div class="step" role="listitem">4. Potwierdzenie</div>
+        </div>
+
+        <form id="appointmentForm" novalidate aria-label="Formularz umawiania wizyty">
+
+          <!-- Sekcja: Dane właściciela -->
+          <h3 class="form-section-title">👤 Dane właściciela</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ownerFirst">Imię <span aria-hidden="true">*</span></label>
+              <input type="text" id="ownerFirst" name="ownerFirst" required autocomplete="given-name" placeholder="np. Anna">
+              <p class="form-error" id="ownerFirstError" role="alert">Podaj swoje imię.</p>
+            </div>
+            <div class="form-group">
+              <label for="ownerLast">Nazwisko <span aria-hidden="true">*</span></label>
+              <input type="text" id="ownerLast" name="ownerLast" required autocomplete="family-name" placeholder="np. Kowalska">
+              <p class="form-error" id="ownerLastError" role="alert">Podaj swoje nazwisko.</p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ownerEmail">E-mail <span aria-hidden="true">*</span></label>
+              <input type="email" id="ownerEmail" name="ownerEmail" required autocomplete="email" placeholder="twoj@email.pl">
+              <p class="form-error" id="ownerEmailError" role="alert">Podaj poprawny e-mail.</p>
+            </div>
+            <div class="form-group">
+              <label for="ownerPhone">Telefon <span aria-hidden="true">*</span></label>
+              <input type="tel" id="ownerPhone" name="ownerPhone" required autocomplete="tel" placeholder="+48 500 000 000">
+              <p class="form-error" id="ownerPhoneError" role="alert">Podaj numer telefonu.</p>
+            </div>
+          </div>
+
+          <!-- Sekcja: Dane zwierzęcia -->
+          <h3 class="form-section-title">🐾 Dane zwierzęcia</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="petName2">Imię zwierzęcia <span aria-hidden="true">*</span></label>
+              <input type="text" id="petName2" name="petName" required placeholder="np. Burek">
+              <p class="form-error" id="petNameError" role="alert">Podaj imię zwierzęcia.</p>
+            </div>
+            <div class="form-group">
+              <label for="petSpecies">Gatunek <span aria-hidden="true">*</span></label>
+              <select id="petSpecies" name="petSpecies" required>
+                <option value="">Wybierz gatunek</option>
+                <option>Pies</option>
+                <option>Kot</option>
+                <option>Królik</option>
+                <option>Świnka morska</option>
+                <option>Chomik</option>
+                <option>Ptak</option>
+                <option>Inne</option>
+              </select>
+              <p class="form-error" id="petSpeciesError" role="alert">Wybierz gatunek zwierzęcia.</p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="petBreed">Rasa</label>
+              <input type="text" id="petBreed" name="petBreed" placeholder="np. Labrador retriever">
+            </div>
+            <div class="form-group">
+              <label for="petAge">Wiek przybliżony</label>
+              <select id="petAge" name="petAge">
+                <option value="">Wybierz wiek</option>
+                <option>Szczenię/kocię (do 1 roku)</option>
+                <option>Młody (1–3 lata)</option>
+                <option>Dorosły (3–7 lat)</option>
+                <option>Senior (powyżej 7 lat)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Sekcja: Usługa i lekarz -->
+          <h3 class="form-section-title">🩺 Usługa i lekarz</h3>
+          <div class="form-group">
+            <label for="service">Rodzaj usługi <span aria-hidden="true">*</span></label>
+            <select id="service" name="service" required>
+              <option value="">Wybierz usługę</option>
+              <option>Wizyta ogólna / badanie kontrolne</option>
+              <option>Szczepienia i profilaktyka</option>
+              <option>Chirurgia – konsultacja</option>
+              <option>Diagnostyka USG</option>
+              <option>Diagnostyka RTG</option>
+              <option>Badania laboratoryjne</option>
+              <option>Stomatologia</option>
+              <option>Dermatologia</option>
+              <option>Opieka geriatryczna</option>
+              <option>Mikrochipowanie</option>
+              <option>Inne</option>
+            </select>
+            <p class="form-error" id="serviceError" role="alert">Wybierz rodzaj usługi.</p>
+          </div>
+          <div class="form-group">
+            <label for="doctor">Preferowany lekarz</label>
+            <select id="doctor" name="doctor">
+              <option value="">Dowolny dostępny lekarz</option>
+              <option>Dr Magdalena Kowalska (chirurgia, interna)</option>
+              <option>Dr Piotr Nowak (chirurgia ortopedyczna)</option>
+              <option>Dr Anna Wójcik (dermatologia, alergie)</option>
+              <option>Dr Tomasz Zieliński (diagnostyka obrazowa)</option>
+            </select>
+          </div>
+
+          <!-- Sekcja: Termin -->
+          <h3 class="form-section-title">📅 Wybierz termin</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="visitDate2">Data wizyty <span aria-hidden="true">*</span></label>
+              <input type="date" id="visitDate2" name="visitDate" required min="">
+              <p class="form-error" id="visitDateError" role="alert">Wybierz datę wizyty.</p>
+            </div>
+            <div class="form-group">
+              <label for="visitType">Typ wizyty</label>
+              <select id="visitType" name="visitType">
+                <option>Stacjonarna (w klinice)</option>
+                <option>Teleporada (telefon/video)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Preferowana godzina</label>
+            <div class="time-slots" role="group" aria-label="Dostępne godziny">
+              <button type="button" class="time-slot" aria-pressed="false">8:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">9:00</button>
+              <button type="button" class="time-slot unavailable" aria-pressed="false" aria-disabled="true" disabled>10:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">11:00</button>
+              <button type="button" class="time-slot unavailable" aria-pressed="false" aria-disabled="true" disabled>12:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">13:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">14:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">15:00</button>
+              <button type="button" class="time-slot unavailable" aria-pressed="false" aria-disabled="true" disabled>16:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">17:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">18:00</button>
+              <button type="button" class="time-slot" aria-pressed="false">19:00</button>
+            </div>
+          </div>
+
+          <!-- Dodatkowe informacje -->
+          <div class="form-group">
+            <label for="symptoms">Opis objawów / powód wizyty</label>
+            <textarea id="symptoms" name="symptoms" placeholder="Opisz objawy, które zaobserwowałeś u swojego pupila lub podaj powód wizyty..."></textarea>
+          </div>
+
+          <!-- Podsumowanie -->
+          <div class="summary-box" id="summaryBox" aria-live="polite" aria-label="Podsumowanie rejestracji">
+            <h3>📋 Podsumowanie wizyty</h3>
+            <div class="summary-row"><span>Właściciel:</span><span id="summOwner">–</span></div>
+            <div class="summary-row"><span>Zwierzę:</span><span id="summPet">–</span></div>
+            <div class="summary-row"><span>Usługa:</span><span id="summService">–</span></div>
+            <div class="summary-row"><span>Data:</span><span id="summDate">–</span></div>
+            <div class="summary-row"><span>Godzina:</span><span id="summTime">–</span></div>
+          </div>
+
+          <!-- RODO -->
+          <div class="form-group">
+            <label style="display:flex;align-items:flex-start;gap:0.6rem;cursor:pointer;font-size:0.82rem;font-weight:400;text-transform:none;letter-spacing:0;color:var(--mid-grey);">
+              <input type="checkbox" id="rodo2" name="rodo" required style="margin-top:3px;flex-shrink:0;width:16px;height:16px;">
+              <span>Wyrażam zgodę na przetwarzanie moich danych osobowych przez VetCare w celu rejestracji i obsługi wizyty, zgodnie z <a href="#" style="color:var(--green-light)">Polityką Prywatności</a>. <span aria-hidden="true">*</span></span>
+            </label>
+            <p class="form-error" id="rodo2Error" role="alert">Wymagana zgoda na przetwarzanie danych.</p>
+          </div>
+
+          <button type="submit" class="btn-green" style="width:100%;justify-content:center;font-size:0.95rem;padding:1rem 2rem;">
+            📅 Zarezerwuj wizytę
+          </button>
+
+          <div class="form-success" id="appointmentSuccess" role="alert" aria-live="polite">
+            ✅ <strong>Wizyta zarezerwowana!</strong> Wyślemy potwierdzenie na podany e-mail i numer telefonu. Do zobaczenia w VetCare!
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span style="font-size:1.8rem" aria-hidden="true">🐾</span>
+          <div>
+            <span style="font-family:var(--font-display);font-size:1.4rem;color:var(--white);font-weight:600;">VetCare</span>
+            <span style="display:block;font-size:0.6rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--teal-light);">Klinika Weterynaryjna</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Profesjonalna opieka weterynaryjna we Wrocławiu od 2012 roku.</p>
+      </div>
+      <nav class="footer-col" aria-label="Usługi"><h4>Usługi</h4><ul><li><a href="uslugi.html">Wizyta ogólna</a></li><li><a href="uslugi.html">Szczepienia</a></li><li><a href="uslugi.html">Chirurgia</a></li><li><a href="uslugi.html">Diagnostyka</a></li></ul></nav>
+      <nav class="footer-col" aria-label="Klinika"><h4>Klinika</h4><ul><li><a href="klinika.html">O klinice</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="rejestracja.html">Umów wizytę</a></li></ul></nav>
+      <address class="footer-col footer-contact" style="font-style:normal;"><h4>Kontakt</h4><ul><li>📍 ul. Świdnicka 22, Wrocław</li><li>📞 <a href="tel:+48713456789" style="color:rgba(255,255,255,0.55)">+48 71 345 67 89</a></li><li>✉️ <a href="mailto:kontakt@vetcare.pl" style="color:rgba(255,255,255,0.55)">kontakt@vetcare.pl</a></li></ul></address>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VetCare Klinika Weterynaryjna. Wszelkie prawa zastrzeżone.</p>
+      <ul class="footer-links"><li><a href="#">Polityka prywatności</a></li><li><a href="#">Regulamin</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+/* Appointment page extras */
+// Set min date to today
+const dateInput = document.getElementById('visitDate2');
+if (dateInput) {
+  const today = new Date().toISOString().split('T')[0];
+  dateInput.min = today;
+}
+
+// Time slot selection
+const timeSlots = document.querySelectorAll('.time-slot:not(.unavailable)');
+let selectedTime = '';
+timeSlots.forEach(slot => {
+  slot.addEventListener('click', () => {
+    timeSlots.forEach(s => { s.classList.remove('selected'); s.setAttribute('aria-pressed','false'); });
+    slot.classList.add('selected');
+    slot.setAttribute('aria-pressed','true');
+    selectedTime = slot.textContent.trim();
+    updateSummary();
+  });
+});
+
+// Live summary update
+function updateSummary() {
+  const first = document.getElementById('ownerFirst')?.value || '';
+  const last = document.getElementById('ownerLast')?.value || '';
+  const petN = document.getElementById('petName2')?.value || '';
+  const petS = document.getElementById('petSpecies')?.value || '';
+  const svc = document.getElementById('service')?.value || '';
+  const dt = document.getElementById('visitDate2')?.value || '';
+  document.getElementById('summOwner').textContent = (first || last) ? `${first} ${last}`.trim() : '–';
+  document.getElementById('summPet').textContent = (petN || petS) ? `${petN} (${petS || '?'})` : '–';
+  document.getElementById('summService').textContent = svc || '–';
+  document.getElementById('summDate').textContent = dt ? new Date(dt).toLocaleDateString('pl-PL') : '–';
+  document.getElementById('summTime').textContent = selectedTime || '–';
+}
+['ownerFirst','ownerLast','petName2','petSpecies','service','visitDate2'].forEach(id => {
+  document.getElementById(id)?.addEventListener('input', updateSummary);
+  document.getElementById(id)?.addEventListener('change', updateSummary);
+});
+
+// Appointment form submit
+document.getElementById('appointmentForm')?.addEventListener('submit', function(e) {
+  e.preventDefault();
+  let valid = true;
+  const fields = [
+    {id:'ownerFirst', errId:'ownerFirstError'},
+    {id:'ownerLast', errId:'ownerLastError'},
+    {id:'ownerEmail', errId:'ownerEmailError', type:'email'},
+    {id:'ownerPhone', errId:'ownerPhoneError'},
+    {id:'petName2', errId:'petNameError'},
+    {id:'petSpecies', errId:'petSpeciesError'},
+    {id:'service', errId:'serviceError'},
+    {id:'visitDate2', errId:'visitDateError'},
+  ];
+  fields.forEach(f => {
+    const el = document.getElementById(f.id);
+    const err = document.getElementById(f.errId);
+    if (!el || !err) return;
+    let ok = el.value.trim() !== '';
+    if (f.type === 'email' && ok) ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value);
+    if (!ok) { el.classList.add('error'); err.style.display = 'block'; valid = false; }
+    else { el.classList.remove('error'); err.style.display = 'none'; }
+  });
+  const rodo2 = document.getElementById('rodo2');
+  const rodo2Err = document.getElementById('rodo2Error');
+  if (rodo2 && !rodo2.checked) { rodo2Err.style.display='block'; valid=false; }
+  else if (rodo2Err) rodo2Err.style.display='none';
+  if (valid) {
+    document.getElementById('appointmentSuccess').style.display = 'block';
+    this.reset();
+    selectedTime = '';
+    timeSlots.forEach(s => { s.classList.remove('selected'); s.setAttribute('aria-pressed','false'); });
+    updateSummary();
+    document.getElementById('appointmentSuccess').focus();
+  }
+});
+</script>
+</body>
+</html>

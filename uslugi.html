@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usługi – VetCare Klinika Weterynaryjna</title>
+<meta name="description" content="Pełna oferta usług weterynaryjnych VetCare: badania, szczepienia, chirurgia, diagnostyka, stomatologia i więcej.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Przejdź do treści</a>
+<button class="contrast-toggle" id="contrastToggle" aria-label="Tryb wysokiego kontrastu"><span aria-hidden="true">◐</span></button>
+
+<nav class="navbar" id="navbar" role="navigation" aria-label="Nawigacja główna">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="VetCare – strona główna">
+      <span class="logo-paw" aria-hidden="true">🐾</span>
+      <div class="nav-logo-text">
+        <span class="logo-vet">VetCare</span>
+        <span class="logo-care">Klinika Weterynaryjna</span>
+      </div>
+    </a>
+    <ul class="nav-menu" id="navMenu" role="menubar">
+      <li role="none"><a href="index.html" class="nav-link" role="menuitem">Główna</a></li>
+      <li class="nav-dropdown" role="none">
+        <a href="uslugi.html" class="nav-link active" role="menuitem" aria-haspopup="true" aria-expanded="false">
+          Usługi <span class="arrow" aria-hidden="true">▾</span>
+        </a>
+        <ul class="dropdown-menu" role="menu">
+          <li role="none"><a href="uslugi.html" role="menuitem">Wszystkie usługi</a></li>
+          <li role="none"><a href="uslugi.html?type=profilaktyka" role="menuitem">Profilaktyka</a></li>
+          <li role="none"><a href="uslugi.html?type=chirurgia" role="menuitem">Chirurgia</a></li>
+          <li role="none"><a href="uslugi.html?type=diagnostyka" role="menuitem">Diagnostyka</a></li>
+        </ul>
+      </li>
+      <li role="none"><a href="klinika.html" class="nav-link" role="menuitem">O klinice</a></li>
+      <li role="none"><a href="galeria.html" class="nav-link" role="menuitem">Galeria</a></li>
+      <li role="none"><a href="kontakt.html" class="nav-link" role="menuitem">Kontakt</a></li>
+      <li role="none"><a href="rejestracja.html" class="nav-link" role="menuitem" style="background:var(--green-light);color:#fff;border-radius:50px;padding:0.4rem 1rem;">Umów wizytę</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="navMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="Nagłówek strony usług">
+  <div class="page-hero-inner">
+    <nav aria-label="Ścieżka nawigacji">
+      <p class="page-breadcrumb"><a href="index.html">Główna</a> / Usługi</p>
+    </nav>
+    <h1 class="page-title">Nasze <em style="font-style:italic;color:var(--teal-light)">usługi</em></h1>
+  </div>
+</section>
+
+<main id="main-content">
+
+<!-- FILTERS -->
+<div class="filters-bar" role="navigation" aria-label="Filtruj usługi">
+  <div class="filters-inner">
+    <button class="filter-chip active" data-filter="all" aria-pressed="true">Wszystkie</button>
+    <button class="filter-chip" data-filter="profilaktyka" aria-pressed="false">Profilaktyka</button>
+    <button class="filter-chip" data-filter="chirurgia" aria-pressed="false">Chirurgia</button>
+    <button class="filter-chip" data-filter="diagnostyka" aria-pressed="false">Diagnostyka</button>
+    <button class="filter-chip" data-filter="stomatologia" aria-pressed="false">Stomatologia</button>
+    <button class="filter-chip" data-filter="dermatologia" aria-pressed="false">Dermatologia</button>
+    <button class="filter-chip" data-filter="geriatria" aria-pressed="false">Geriatria</button>
+  </div>
+</div>
+
+<!-- LISTINGS -->
+<section class="listings-page-section" aria-label="Lista usług weterynaryjnych">
+  <div class="container">
+    <div class="listings-page-grid" id="servicesGrid">
+
+      <!-- Wizyta ogólna -->
+      <article class="listing-card fade-in" data-type="profilaktyka">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Weterynarz bada psa w gabinecie" loading="lazy">
+          <span class="card-badge">Podstawowa</span>
+          <span class="card-price">Od 80 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Wizyta ogólna</h2>
+          <p class="card-location">🩺 Profilaktyka</p>
+          <p class="card-desc">Kompleksowe badanie kliniczne, ocena stanu zdrowia, wywiad z właścicielem. Zalecenia dotyczące żywienia, profilaktyki i stylu życia zwierzęcia.</p>
+          <div class="card-features">
+            <span>🐕 Psy</span><span>🐈 Koty</span><span>🐇 Gryzonie</span>
+          </div>
+          <a href="rejestracja.html?id=1" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Szczepienia -->
+      <article class="listing-card fade-in" data-type="profilaktyka">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/7469213/pexels-photo-7469213.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Szczepienie zwierzęcia" loading="lazy">
+          <span class="card-badge">Obowiązkowe</span>
+          <span class="card-price">Od 60 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Szczepienia i odrobaczanie</h2>
+          <p class="card-location">💉 Profilaktyka</p>
+          <p class="card-desc">Pełen program szczepień ochronnych, odrobaczanie, ochrona przed pchłami i kleszczami. Wystawiamy paszporty i książeczki zdrowia.</p>
+          <div class="card-features">
+            <span>📋 Paszport</span><span>🛡️ Ochrona</span><span>💊 Odrobaczanie</span>
+          </div>
+          <a href="rejestracja.html?id=2" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Chirurgia -->
+      <article class="listing-card fade-in" data-type="chirurgia">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/5668856/pexels-photo-5668856.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Zabieg chirurgiczny weterynaryjny" loading="lazy">
+          <span class="card-badge" style="background:#e05a3a">Specjalistyczne</span>
+          <span class="card-price">Od 400 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Chirurgia ogólna</h2>
+          <p class="card-location">🔪 Chirurgia</p>
+          <p class="card-desc">Zabiegi chirurgiczne z pełnym znieczuleniem, w tym kastracja, sterylizacja, usuwanie nowotworów, operacje ortopedyczne i chirurgia tkanek miękkich.</p>
+          <div class="card-features">
+            <span>🏥 Sala op.</span><span>💉 Znieczulenie</span><span>🩹 Opieka</span>
+          </div>
+          <a href="rejestracja.html?id=3" class="btn-outline">Umów konsultację</a>
+        </div>
+      </article>
+
+      <!-- USG -->
+      <article class="listing-card fade-in" data-type="diagnostyka">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Badanie USG zwierzęcia" loading="lazy">
+          <span class="card-badge" style="background:#3ab5c0">Diagnostyka</span>
+          <span class="card-price">Od 150 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">USG i RTG cyfrowe</h2>
+          <p class="card-location">🔬 Diagnostyka obrazowa</p>
+          <p class="card-desc">Ultrasonografia jamy brzusznej, serca, narządów wewnętrznych. Rentgenografia cyfrowa kości, klatki piersiowej i przewodu pokarmowego.</p>
+          <div class="card-features">
+            <span>📡 USG</span><span>☢️ RTG cyfrowe</span><span>📊 Wyniki</span>
+          </div>
+          <a href="rejestracja.html?id=4" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Laboratorium -->
+      <article class="listing-card fade-in" data-type="diagnostyka">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/4587977/pexels-photo-4587977.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Badania laboratoryjne krwi" loading="lazy">
+          <span class="card-badge" style="background:#3ab5c0">Diagnostyka</span>
+          <span class="card-price">Od 90 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Badania laboratoryjne</h2>
+          <p class="card-location">🧪 Laboratorium</p>
+          <p class="card-desc">Morfologia krwi, biochemia, badanie moczu i kału, testy alergiczne, posiewy bakteriologiczne. Wyniki w ciągu kilku godzin.</p>
+          <div class="card-features">
+            <span>🩸 Krew</span><span>🧫 Posiewy</span><span>⚡ Szybki wynik</span>
+          </div>
+          <a href="rejestracja.html?id=5" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Stomatologia -->
+      <article class="listing-card fade-in" data-type="stomatologia">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/6235235/pexels-photo-6235235.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Stomatologia weterynaryjna" loading="lazy">
+          <span class="card-badge">Specjalistyczne</span>
+          <span class="card-price">Od 200 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Stomatologia weterynaryjna</h2>
+          <p class="card-location">🦷 Stomatologia</p>
+          <p class="card-desc">Profesjonalne czyszczenie zębów pod narkozą, usuwanie kamienia, ekstrakcje zębów, leczenie chorób przyzębia. Profilaktyka stomatologiczna.</p>
+          <div class="card-features">
+            <span>🦷 Czyszczenie</span><span>💉 Narkoza</span><span>✅ Profilaktyka</span>
+          </div>
+          <a href="rejestracja.html?id=6" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Dermatologia -->
+      <article class="listing-card fade-in" data-type="dermatologia">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dermatologia weterynaryjna – badanie skóry" loading="lazy">
+          <span class="card-badge">Specjalistyczne</span>
+          <span class="card-price">Od 120 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Dermatologia</h2>
+          <p class="card-location">🔍 Choroby skóry</p>
+          <p class="card-desc">Diagnozowanie i leczenie chorób skóry, alergii, grzybic, chorób uszu. Testy alergiczne, biopsje skóry i kompleksowe leczenie dermatologiczne.</p>
+          <div class="card-features">
+            <span>🌿 Alergie</span><span>🧴 Leczenie</span><span>👂 Uszy</span>
+          </div>
+          <a href="rejestracja.html?id=7" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Geriatria -->
+      <article class="listing-card fade-in" data-type="geriatria">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/7210754/pexels-photo-7210754.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Opieka geriatryczna nad starszym psem" loading="lazy">
+          <span class="card-badge">Seniorzy</span>
+          <span class="card-price">Od 100 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Opieka geriatryczna</h2>
+          <p class="card-location">👴 Starsze zwierzęta</p>
+          <p class="card-desc">Kompleksowa opieka nad starszymi zwierzętami. Regularne badania profilaktyczne, zarządzanie bólem, dieta geriatryczna, poprawa jakości życia seniora.</p>
+          <div class="card-features">
+            <span>🏥 Kontrola</span><span>💊 Leczenie bólu</span><span>❤️ Troska</span>
+          </div>
+          <a href="rejestracja.html?id=8" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+      <!-- Mikrochipowanie -->
+      <article class="listing-card fade-in" data-type="profilaktyka">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/4588469/pexels-photo-4588469.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mikrochipowanie zwierzęcia" loading="lazy">
+          <span class="card-badge">Bezpieczeństwo</span>
+          <span class="card-price">60 zł</span>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Mikrochipowanie</h2>
+          <p class="card-location">📡 Identyfikacja</p>
+          <p class="card-desc">Wszczepienie mikrochipa ISO z rejestracją w ogólnopolskiej bazie danych. Szybki i bezbolesny zabieg gwarantujący identyfikację Twojego pupila.</p>
+          <div class="card-features">
+            <span>📡 ISO chip</span><span>🗄️ Baza danych</span><span>⚡ Szybko</span>
+          </div>
+          <a href="rejestracja.html?id=9" class="btn-outline">Umów wizytę</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-labelledby="cta-services-heading">
+  <div class="cta-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content">
+      <p class="section-eyebrow light">Gotowy na wizytę?</p>
+      <h2 class="cta-title" id="cta-services-heading">Zarezerwuj termin<br><em>już dziś</em></h2>
+      <p class="cta-desc">Szybka rejestracja online lub telefonicznie. Odpowiadamy na pytania 7 dni w tygodniu.</p>
+      <div class="cta-buttons">
+        <a href="rejestracja.html" class="btn-green">📅 Umów wizytę online</a>
+        <a href="kontakt.html" class="btn-outline-white">Skontaktuj się z nami</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span style="font-size:1.8rem" aria-hidden="true">🐾</span>
+          <div>
+            <span style="font-family:var(--font-display);font-size:1.4rem;color:var(--white);font-weight:600;">VetCare</span>
+            <span style="display:block;font-size:0.6rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--teal-light);">Klinika Weterynaryjna</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Profesjonalna opieka weterynaryjna we Wrocławiu od 2012 roku.</p>
+        <nav aria-label="Media społecznościowe">
+          <ul class="social-links">
+            <li><a href="#" class="social-link" aria-label="Facebook VetCare"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a></li>
+            <li><a href="#" class="social-link" aria-label="Instagram VetCare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+          </ul>
+        </nav>
+      </div>
+      <nav class="footer-col" aria-label="Usługi"><h4>Usługi</h4><ul><li><a href="uslugi.html">Wizyta ogólna</a></li><li><a href="uslugi.html">Szczepienia</a></li><li><a href="uslugi.html">Chirurgia</a></li><li><a href="uslugi.html">Diagnostyka</a></li><li><a href="uslugi.html">Stomatologia</a></li></ul></nav>
+      <nav class="footer-col" aria-label="Klinika"><h4>Klinika</h4><ul><li><a href="klinika.html">O klinice</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="rejestracja.html">Umów wizytę</a></li></ul></nav>
+      <address class="footer-col footer-contact" style="font-style:normal;"><h4>Kontakt</h4><ul><li>📍 ul. Świdnicka 22, Wrocław</li><li>📞 <a href="tel:+48713456789" style="color:rgba(255,255,255,0.55)">+48 71 345 67 89</a></li><li>✉️ <a href="mailto:kontakt@vetcare.pl" style="color:rgba(255,255,255,0.55)">kontakt@vetcare.pl</a></li><li>🕐 Pn–Pt: 8:00–20:00</li></ul></address>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VetCare Klinika Weterynaryjna. Wszelkie prawa zastrzeżone.</p>
+      <ul class="footer-links"><li><a href="#">Polityka prywatności</a></li><li><a href="#">Regulamin</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

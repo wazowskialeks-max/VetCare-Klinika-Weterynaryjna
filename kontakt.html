@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt – VetCare Klinika Weterynaryjna Wrocław</title>
+<meta name="description" content="Skontaktuj się z kliniką VetCare. Adres, telefon, godziny otwarcia i formularz kontaktowy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Przejdź do treści</a>
+<button class="contrast-toggle" id="contrastToggle" aria-label="Tryb wysokiego kontrastu"><span aria-hidden="true">◐</span></button>
+
+<nav class="navbar" id="navbar" role="navigation" aria-label="Nawigacja główna">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="VetCare – strona główna">
+      <span class="logo-paw" aria-hidden="true">🐾</span>
+      <div class="nav-logo-text">
+        <span class="logo-vet">VetCare</span>
+        <span class="logo-care">Klinika Weterynaryjna</span>
+      </div>
+    </a>
+    <ul class="nav-menu" id="navMenu" role="menubar">
+      <li role="none"><a href="index.html" class="nav-link" role="menuitem">Główna</a></li>
+      <li class="nav-dropdown" role="none">
+        <a href="uslugi.html" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Usługi <span class="arrow" aria-hidden="true">▾</span></a>
+        <ul class="dropdown-menu" role="menu">
+          <li role="none"><a href="uslugi.html" role="menuitem">Wszystkie usługi</a></li>
+          <li role="none"><a href="uslugi.html?type=profilaktyka" role="menuitem">Profilaktyka</a></li>
+          <li role="none"><a href="uslugi.html?type=chirurgia" role="menuitem">Chirurgia</a></li>
+          <li role="none"><a href="uslugi.html?type=diagnostyka" role="menuitem">Diagnostyka</a></li>
+        </ul>
+      </li>
+      <li role="none"><a href="klinika.html" class="nav-link" role="menuitem">O klinice</a></li>
+      <li role="none"><a href="galeria.html" class="nav-link" role="menuitem">Galeria</a></li>
+      <li role="none"><a href="kontakt.html" class="nav-link active" role="menuitem">Kontakt</a></li>
+      <li role="none"><a href="rejestracja.html" class="nav-link" role="menuitem" style="background:var(--green-light);color:#fff;border-radius:50px;padding:0.4rem 1rem;">Umów wizytę</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="navMenu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </div>
+</nav>
+
+<main id="main-content">
+<section class="contact-section" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- INFO -->
+      <div class="contact-info fade-in">
+        <nav aria-label="Ścieżka nawigacji">
+          <p class="page-breadcrumb" style="color:var(--mid-grey);padding-top:0;margin-bottom:1rem;">
+            <a href="index.html">Główna</a> / Kontakt
+          </p>
+        </nav>
+        <p class="section-eyebrow" style="text-align:left">Jesteśmy tu dla Ciebie</p>
+        <h1 id="contact-heading">Skontaktuj się<br>z nami <em>dzisiaj</em></h1>
+        <span class="gold-line left"></span>
+        <p>Nasz wrocławski zespół ekspertów jest do Twojej dyspozycji 7 dni w tygodniu. Niezależnie od tego, czy chcesz umówić wizytę, zapytać o leczenie swojego pupila lub uzyskać informacje o naszych usługach – pomożemy Ci na każdym kroku.</p>
+        <p>W nagłych przypadkach weterynaryjnych oferujemy całodobowy dyżur telefoniczny SOS dla naszych stałych pacjentów.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-icon" aria-hidden="true">📍</div>
+            <div>
+              <h2>Adres kliniki</h2>
+              <p>ul. Świdnicka 22, 50-068 Wrocław<br>II piętro, obok Rynku</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon" aria-hidden="true">📞</div>
+            <div>
+              <h2>Telefon</h2>
+              <p>
+                <a href="tel:+48713456789" style="color:var(--green-light)">+48 71 345 67 89</a><br>
+                <a href="tel:+48501234567" style="color:var(--green-light)">+48 501 234 567</a> (SOS/mobile)
+              </p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon" aria-hidden="true">✉️</div>
+            <div>
+              <h2>E-mail</h2>
+              <p>
+                <a href="mailto:kontakt@vetcare.pl" style="color:var(--green-light)">kontakt@vetcare.pl</a><br>
+                <a href="mailto:rejestracja@vetcare.pl" style="color:var(--green-light)">rejestracja@vetcare.pl</a>
+              </p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-icon" aria-hidden="true">🕐</div>
+            <div>
+              <h2>Godziny przyjęć</h2>
+              <p>
+                Poniedziałek – Piątek: 8:00–20:00<br>
+                Sobota: 9:00–17:00<br>
+                Niedziela: 10:00–15:00<br>
+                🚨 Dyżur SOS: całą dobę (stali pacjenci)
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form-box fade-in">
+        <h2>Napisz do nas</h2>
+        <p>Odpowiemy najszybciej jak to możliwe – zwykle w ciągu kilku godzin.</p>
+
+        <form id="contactForm" novalidate aria-label="Formularz kontaktowy">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">Imię <span aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+              <input type="text" id="firstName" name="firstName" required autocomplete="given-name" placeholder="np. Anna">
+              <p class="form-error" id="firstNameError" role="alert">Podaj swoje imię.</p>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Nazwisko <span aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+              <input type="text" id="lastName" name="lastName" required autocomplete="family-name" placeholder="np. Kowalska">
+              <p class="form-error" id="lastNameError" role="alert">Podaj swoje nazwisko.</p>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Adres e-mail <span aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="twoj@email.pl">
+            <p class="form-error" id="emailError" role="alert">Podaj poprawny adres e-mail.</p>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefon</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+48 500 000 000">
+          </div>
+          <div class="form-group">
+            <label for="petType">Gatunek zwierzęcia</label>
+            <select id="petType" name="petType">
+              <option value="">Wybierz gatunek</option>
+              <option>Pies</option>
+              <option>Kot</option>
+              <option>Królik</option>
+              <option>Gryzoń</option>
+              <option>Ptak</option>
+              <option>Inne</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="subject">Temat <span aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+            <select id="subject" name="subject" required>
+              <option value="">Wybierz temat</option>
+              <option>Umówienie wizyty</option>
+              <option>Pytanie o usługę</option>
+              <option>Pytanie o leczenie</option>
+              <option>Pilny przypadek</option>
+              <option>Inne</option>
+            </select>
+            <p class="form-error" id="subjectError" role="alert">Wybierz temat wiadomości.</p>
+          </div>
+          <div class="form-group">
+            <label for="message">Wiadomość <span aria-hidden="true">*</span><span class="sr-only">(wymagane)</span></label>
+            <textarea id="message" name="message" required placeholder="Opisz sprawę lub podaj imię i gatunek zwierzęcia..."></textarea>
+            <p class="form-error" id="messageError" role="alert">Napisz swoją wiadomość.</p>
+          </div>
+          <div class="form-group">
+            <label style="display:flex;align-items:flex-start;gap:0.6rem;cursor:pointer;font-size:0.82rem;font-weight:400;text-transform:none;letter-spacing:0;color:var(--mid-grey);">
+              <input type="checkbox" id="rodo" name="rodo" required style="margin-top:3px;flex-shrink:0;width:16px;height:16px;">
+              <span>Wyrażam zgodę na przetwarzanie moich danych osobowych przez VetCare w celu udzielenia odpowiedzi na moją wiadomość, zgodnie z <a href="#" style="color:var(--green-light)">Polityką Prywatności</a>. <span aria-hidden="true">*</span></span>
+            </label>
+            <p class="form-error" id="rodoError" role="alert">Wymagana zgoda na przetwarzanie danych.</p>
+          </div>
+          <button type="submit" class="btn-green" style="width:100%;justify-content:center;">Wyślij wiadomość →</button>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+            ✅ Wiadomość wysłana! Odezwiemy się najszybciej jak to możliwe.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MAPA – pełna szerokość -->
+  <div class="map-full-section" aria-label="Mapa dojazdu do kliniki VetCare">
+    <div class="container">
+      <div class="map-full-header">
+        <div>
+          <p class="section-eyebrow" style="text-align:left">Dojazd</p>
+          <h2 class="map-full-title">Znajdź nas <em>we Wrocławiu</em></h2>
+          <p class="map-full-desc">Jesteśmy w samym centrum miasta – ul. Świdnicka 22, II piętro. Świetna komunikacja miejska, parking w pobliżu Rynku.</p>
+        </div>
+        <div class="map-badges">
+          <span class="map-badge">🚌 Tramwaj – przystanek Świdnicka</span>
+          <span class="map-badge">🅿️ Parking – ul. Kazimierza Wielkiego</span>
+          <span class="map-badge">🚶 5 min od Rynku</span>
+        </div>
+      </div>
+    </div>
+    <div class="map-embed-full" style="border-radius:0 0 var(--radius) var(--radius); overflow:hidden;">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2505.9!2d17.0315!3d51.1089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470fc277d4d014e9%3A0x4e7e20e6d2a6a50a!2s%C5%9Awidnicka%2022%2C%20Wroc%C5%82aw!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl"
+        width="100%" height="400"
+        style="border:0; display:block;"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Mapa – lokalizacja kliniki VetCare we Wrocławiu">
+      </iframe>
+    </div>
+  </div>
+
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span style="font-size:1.8rem" aria-hidden="true">🐾</span>
+          <div>
+            <span style="font-family:var(--font-display);font-size:1.4rem;color:var(--white);font-weight:600;">VetCare</span>
+            <span style="display:block;font-size:0.6rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--teal-light);">Klinika Weterynaryjna</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Profesjonalna opieka weterynaryjna we Wrocławiu od 2012 roku.</p>
+      </div>
+      <nav class="footer-col" aria-label="Usługi"><h4>Usługi</h4><ul><li><a href="uslugi.html">Wizyta ogólna</a></li><li><a href="uslugi.html">Szczepienia</a></li><li><a href="uslugi.html">Chirurgia</a></li><li><a href="uslugi.html">Diagnostyka</a></li></ul></nav>
+      <nav class="footer-col" aria-label="Klinika"><h4>Klinika</h4><ul><li><a href="klinika.html">O klinice</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="rejestracja.html">Umów wizytę</a></li></ul></nav>
+      <address class="footer-col footer-contact" style="font-style:normal;"><h4>Kontakt</h4><ul><li>📍 ul. Świdnicka 22, Wrocław</li><li>📞 <a href="tel:+48713456789" style="color:rgba(255,255,255,0.55)">+48 71 345 67 89</a></li><li>✉️ <a href="mailto:kontakt@vetcare.pl" style="color:rgba(255,255,255,0.55)">kontakt@vetcare.pl</a></li><li>🕐 Pn–Pt: 8:00–20:00</li></ul></address>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VetCare Klinika Weterynaryjna. Wszelkie prawa zastrzeżone.</p>
+      <ul class="footer-links"><li><a href="#">Polityka prywatności</a></li><li><a href="#">Regulamin</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VetCare – Klinika Weterynaryjna Wrocław</title>
+<meta name="description" content="VetCare to nowoczesna klinika weterynaryjna we Wrocławiu. Zapewniamy profesjonalną opiekę medyczną dla Twoich zwierząt domowych.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SKIP LINK -->
+<a href="#main-content" class="skip-link">Przejdź do treści</a>
+
+<!-- CONTRAST TOGGLE -->
+<button class="contrast-toggle" id="contrastToggle" aria-label="Tryb wysokiego kontrastu">
+  <span class="contrast-icon" aria-hidden="true">◐</span>
+</button>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Nawigacja główna">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="VetCare – strona główna">
+      <span class="logo-paw" aria-hidden="true">🐾</span>
+      <div class="nav-logo-text">
+        <span class="logo-vet">VetCare</span>
+        <span class="logo-care">Klinika Weterynaryjna</span>
+      </div>
+    </a>
+
+    <ul class="nav-menu" id="navMenu" role="menubar">
+      <li role="none"><a href="index.html" class="nav-link active" role="menuitem">Główna</a></li>
+      <li class="nav-dropdown" role="none">
+        <a href="uslugi.html" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">
+          Usługi <span class="arrow" aria-hidden="true">▾</span>
+        </a>
+        <ul class="dropdown-menu" role="menu" aria-label="Usługi weterynaryjne">
+          <li role="none"><a href="uslugi.html" role="menuitem">Wszystkie usługi</a></li>
+          <li role="none"><a href="uslugi.html?type=profilaktyka" role="menuitem">Profilaktyka</a></li>
+          <li role="none"><a href="uslugi.html?type=chirurgia" role="menuitem">Chirurgia</a></li>
+          <li role="none"><a href="uslugi.html?type=diagnostyka" role="menuitem">Diagnostyka</a></li>
+        </ul>
+      </li>
+      <li role="none"><a href="klinika.html" class="nav-link" role="menuitem">O klinice</a></li>
+      <li role="none"><a href="galeria.html" class="nav-link" role="menuitem">Galeria</a></li>
+      <li role="none"><a href="kontakt.html" class="nav-link" role="menuitem">Kontakt</a></li>
+      <li role="none"><a href="rejestracja.html" class="nav-link" role="menuitem" style="background:var(--green-light);color:#fff;border-radius:50px;padding:0.4rem 1rem;">Umów wizytę</a></li>
+    </ul>
+
+    <button class="nav-burger" id="navBurger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="navMenu">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO SLIDER -->
+<main id="main-content">
+<section class="hero" aria-label="Baner główny">
+  <div class="slider" id="heroSlider" role="region" aria-label="Slider ze zdjęciami kliniki" aria-live="polite">
+
+    <div class="slide active" role="img"
+      style="background-image: url('https://images.pexels.com/photos/1851164/pexels-photo-1851164.jpeg?auto=compress&cs=tinysrgb&w=1600')"
+      aria-label="Pies golden retriever – szczęśliwy pacjent VetCare">
+      <div class="slide-overlay" aria-hidden="true"></div>
+      <div class="slide-content">
+        <p class="slide-subtitle">Nowoczesna klinika weterynaryjna</p>
+        <h1 class="slide-title">Twój pupil<br>zasługuje na<br><em>najlepszą opiekę</em></h1>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="rejestracja.html" class="btn-green">Umów wizytę</a>
+          <a href="uslugi.html" class="btn-outline-white">Nasze usługi</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" role="img"
+      style="background-image: url('https://images.pexels.com/photos/2061057/pexels-photo-2061057.jpeg?auto=compress&cs=tinysrgb&w=1600')"
+      aria-label="Kot podczas badania weterynaryjnego">
+      <div class="slide-overlay" aria-hidden="true"></div>
+      <div class="slide-content">
+        <p class="slide-subtitle">Profesjonalny zespół lekarzy</p>
+        <h2 class="slide-title">Doświadczeni<br>weterynarze z<br><em>pasją do zwierząt</em></h2>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="klinika.html" class="btn-green">Poznaj nasz zespół</a>
+          <a href="kontakt.html" class="btn-outline-white">Kontakt</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide" role="img"
+      style="background-image: url('https://images.pexels.com/photos/4588052/pexels-photo-4588052.jpeg?auto=compress&cs=tinysrgb&w=1600')"
+      aria-label="Nowoczesny sprzęt diagnostyczny w klinice">
+      <div class="slide-overlay" aria-hidden="true"></div>
+      <div class="slide-content">
+        <p class="slide-subtitle">Nowoczesna diagnostyka</p>
+        <h2 class="slide-title">Sprzęt najwyższej<br>klasy dla zdrowia<br><em>Twojego pupila</em></h2>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="uslugi.html?type=diagnostyka" class="btn-green">Diagnostyka</a>
+          <a href="galeria.html" class="btn-outline-white">Galeria</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Slider controls -->
+  <div class="slider-controls" role="group" aria-label="Kontrolki slidera">
+    <button class="slider-btn" id="sliderPrev" aria-label="Poprzednie zdjęcie">&#8249;</button>
+    <div class="slider-dots" role="tablist" aria-label="Wybierz slajd">
+      <button class="dot active" role="tab" aria-selected="true" aria-label="Slajd 1" data-index="0"></button>
+      <button class="dot" role="tab" aria-selected="false" aria-label="Slajd 2" data-index="1"></button>
+      <button class="dot" role="tab" aria-selected="false" aria-label="Slajd 3" data-index="2"></button>
+    </div>
+    <button class="slider-btn" id="sliderNext" aria-label="Następne zdjęcie">&#8250;</button>
+  </div>
+</section>
+
+<!-- QUICK APPOINTMENT SEARCH -->
+<section class="search-section" aria-label="Szybkie umawianie wizyty">
+  <div class="search-box">
+    <p class="search-title">Umów wizytę online – szybko i wygodnie</p>
+    <form class="search-form" id="quickForm" novalidate aria-label="Formularz szybkiej rejestracji">
+      <div class="search-field">
+        <label for="petName">Imię zwierzęcia</label>
+        <input type="text" id="petName" name="petName" placeholder="np. Burek" autocomplete="off">
+      </div>
+      <div class="search-field">
+        <label for="serviceType">Rodzaj usługi</label>
+        <select id="serviceType" name="serviceType">
+          <option value="">Wybierz usługę</option>
+          <option>Wizyta ogólna</option>
+          <option>Szczepienia</option>
+          <option>Chirurgia</option>
+          <option>Diagnostyka USG/RTG</option>
+          <option>Stomatologia</option>
+          <option>Dermatologia</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label for="visitDate">Data wizyty</label>
+        <input type="date" id="visitDate" name="visitDate">
+      </div>
+      <div class="search-field">
+        <label for="phoneQuick">Numer telefonu</label>
+        <input type="tel" id="phoneQuick" name="phoneQuick" placeholder="+48 500 000 000">
+      </div>
+      <button type="submit" class="btn-search">Szukaj terminu →</button>
+    </form>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section" aria-label="Statystyki kliniki">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-in">
+        <span class="stat-number" aria-label="Ponad 15 000 zadowolonych pacjentów">15 000+</span>
+        <p class="stat-label">Zadowolonych pacjentów</p>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number" aria-label="12 lat na rynku">12</span>
+        <p class="stat-label">Lat doświadczenia</p>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number" aria-label="8 specjalistów weterynarzy">8</span>
+        <p class="stat-label">Lekarzy specjalistów</p>
+      </div>
+      <div class="stat-item fade-in">
+        <span class="stat-number" aria-label="Dostępni 7 dni w tygodniu">7/7</span>
+        <p class="stat-label">Dni w tygodniu</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED SERVICES -->
+<section class="featured-section" id="uslugi" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Co oferujemy</p>
+      <h2 class="section-title" id="services-heading">Nasze <em>usługi</em></h2>
+      <span class="gold-line"></span>
+      <p class="section-desc">Kompleksowa opieka weterynaryjna dla psów, kotów, królików i innych zwierząt domowych.</p>
+    </div>
+
+    <div class="listings-grid">
+      <!-- Card 1 -->
+      <article class="listing-card fade-in">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Weterynarz podczas badania ogólnego psa" loading="lazy">
+          <span class="card-badge">Popularne</span>
+          <span class="card-price">Od 80 zł</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Wizyta ogólna</h3>
+          <p class="card-location">🩺 Profilaktyka i diagnostyka</p>
+          <p class="card-desc">Kompleksowe badanie kliniczne zwierzęcia, ocena stanu zdrowia, zalecenia żywieniowe i profilaktyczne. Dla psów, kotów i małych ssaków.</p>
+          <div class="card-features">
+            <span>🐕 Psy</span><span>🐈 Koty</span><span>🐇 Gryzonie</span>
+          </div>
+          <a href="uslugi.html?id=1" class="btn-outline">Dowiedz się więcej</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="listing-card fade-in">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/7469213/pexels-photo-7469213.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Szczepienie kota w klinice weterynaryjnej" loading="lazy">
+          <span class="card-badge">Obowiązkowe</span>
+          <span class="card-price">Od 60 zł</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Szczepienia i profilaktyka</h3>
+          <p class="card-location">💉 Ochrona zdrowia</p>
+          <p class="card-desc">Szczepienia ochronne, odrobaczanie, ochrona przed pasożytami zewnętrznymi. Wystawiamy paszporty dla zwierząt i książeczki zdrowia.</p>
+          <div class="card-features">
+            <span>📋 Paszport</span><span>💊 Odrobaczanie</span><span>🛡️ Ochrona</span>
+          </div>
+          <a href="uslugi.html?id=2" class="btn-outline">Dowiedz się więcej</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="listing-card fade-in">
+        <div class="card-image-wrap">
+          <img src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nowoczesny aparat USG w gabinecie weterynaryjnym" loading="lazy">
+          <span class="card-badge card-badge" style="background:#3ab5c0">Nowoczesne</span>
+          <span class="card-price">Od 150 zł</span>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">Diagnostyka obrazowa</h3>
+          <p class="card-location">🔬 USG i RTG</p>
+          <p class="card-desc">Ultrasonografia, rentgenografia cyfrowa, badania laboratoryjne krwi i moczu. Szybka diagnoza dzięki nowoczesnemu sprzętowi.</p>
+          <div class="card-features">
+            <span>📡 USG</span><span>☢️ RTG cyfrowe</span><span>🧪 Laboratorium</span>
+          </div>
+          <a href="uslugi.html?id=3" class="btn-outline">Dowiedz się więcej</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-cta">
+      <a href="uslugi.html" class="btn-green">Zobacz wszystkie usługi →</a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="video-section" aria-labelledby="video-heading">
+  <div class="video-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="video-container">
+      <div class="video-text fade-in">
+        <p class="section-eyebrow light">Poznaj nas bliżej</p>
+        <h2 class="section-title light" id="video-heading">Nasza klinika<br>w <em>pigułce</em></h2>
+        <span class="gold-line"></span>
+        <p class="video-desc">VetCare to nie tylko lecznica – to miejsce, gdzie Twoje zwierzę jest traktowane jak członek rodziny. Obejrzyj krótki film o naszej klinice, poznaj nasz zespół i dowiedz się, jak wygląda wizyta w VetCare.</p>
+        <a href="klinika.html" class="btn-outline-white">Więcej o klinice</a>
+      </div>
+      <div class="video-frame-wrap fade-in">
+        <iframe
+          src="https://www.youtube.com/embed/zJY6TCJNOwQ"
+          title="Wirtualny tour po nowoczesnej klinice weterynaryjnej VetCare"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY PREVIEW -->
+<section class="gallery-section" aria-labelledby="gallery-heading">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Nasze zdjęcia</p>
+      <h2 class="section-title" id="gallery-heading">Galeria <em>kliniki</em></h2>
+      <span class="gold-line"></span>
+    </div>
+
+    <div class="gallery-grid" id="homeGallery" role="list">
+      <div class="gallery-item" role="listitem"
+        data-src="https://images.pexels.com/photos/1851164/pexels-photo-1851164.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        data-caption="Szczęśliwy pacjent – golden retriever">
+        <img src="https://images.pexels.com/photos/1851164/pexels-photo-1851164.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Golden retriever – pacjent kliniki VetCare" loading="lazy">
+        <div class="gallery-hover" aria-hidden="true"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item" role="listitem"
+        data-src="https://images.pexels.com/photos/2061057/pexels-photo-2061057.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        data-caption="Badanie kota w gabinecie">
+        <img src="https://images.pexels.com/photos/2061057/pexels-photo-2061057.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Weterynarz bada kota w gabinecie" loading="lazy">
+        <div class="gallery-hover" aria-hidden="true"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item" role="listitem"
+        data-src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        data-caption="Badanie ogólne psa">
+        <img src="https://images.pexels.com/photos/6235241/pexels-photo-6235241.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lekarz weterynarii podczas badania psa" loading="lazy">
+        <div class="gallery-hover" aria-hidden="true"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item" role="listitem"
+        data-src="https://images.pexels.com/photos/4588052/pexels-photo-4588052.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        data-caption="Nowoczesny sprzęt diagnostyczny">
+        <img src="https://images.pexels.com/photos/4588052/pexels-photo-4588052.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nowoczesny gabinet z sprzętem diagnostycznym" loading="lazy">
+        <div class="gallery-hover" aria-hidden="true"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item" role="listitem"
+        data-src="https://images.pexels.com/photos/7469213/pexels-photo-7469213.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        data-caption="Szczepienie kota">
+        <img src="https://images.pexels.com/photos/7469213/pexels-photo-7469213.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Weterynarz szczepi kota" loading="lazy">
+        <div class="gallery-hover" aria-hidden="true"><span>🔍</span></div>
+      </div>
+      <div class="gallery-item" role="listitem"
+        data-src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=1400"
+        data-caption="Laboratorium kliniczne VetCare">
+        <img src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Laboratorium kliniczne w VetCare" loading="lazy">
+        <div class="gallery-hover" aria-hidden="true"><span>🔍</span></div>
+      </div>
+    </div>
+
+    <div class="section-cta" style="margin-top:2rem;">
+      <a href="galeria.html" class="btn-outline">Zobacz całą galerię →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS / OPINIONS -->
+<section class="testimonials-section" aria-labelledby="opinions-heading">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Co mówią właściciele</p>
+      <h2 class="section-title" id="opinions-heading">Opinie naszych <em>klientów</em></h2>
+      <span class="gold-line"></span>
+    </div>
+
+    <div class="testimonials-grid">
+      <blockquote class="testimonial-card fade-in">
+        <p class="testimonial-stars" aria-label="Ocena 5 na 5 gwiazdek">★★★★★</p>
+        <p class="testimonial-text">„Niesamowita klinika! Mój Reksio był bardzo zestresowany, ale lekarze podeszli do niego z taką cierpliwością i troską, że szybko się uspokoił. Profesjonalizm na najwyższym poziomie. Polecam z całego serca!"</p>
+        <footer class="testimonial-author">
+          <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Zdjęcie Anny Kowalskiej" loading="lazy">
+          <div>
+            <strong>Anna Kowalska</strong>
+            <span>Właścicielka labradadora Reksia</span>
+          </div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card featured-testimonial fade-in">
+        <p class="testimonial-stars" aria-label="Ocena 5 na 5 gwiazdek">★★★★★</p>
+        <p class="testimonial-text">„Dr Nowak uratowała życie mojemu kotu Miauowi po wypadku. Profesjonalizm, szybka reakcja i niesamowita opieka pooperacyjna. VetCare to klinika, której można naprawdę zaufać. Dziękuję całemu zespołowi!"</p>
+        <footer class="testimonial-author">
+          <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Zdjęcie Pawła Wiśniewskiego" loading="lazy">
+          <div>
+            <strong>Paweł Wiśniewski</strong>
+            <span>Właściciel kota Miaua</span>
+          </div>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial-card fade-in">
+        <p class="testimonial-stars" aria-label="Ocena 5 na 5 gwiazdek">★★★★★</p>
+        <p class="testimonial-text">„Przychodzę tutaj od 5 lat z moimi trzema kotami. Zawsze miła obsługa, krótki czas oczekiwania i bardzo rozsądne ceny. Gabinety są czyste i nowoczesne. To najlepsza weterynaria we Wrocławiu!"</p>
+        <footer class="testimonial-author">
+          <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Zdjęcie Marty Zielińskiej" loading="lazy">
+          <div>
+            <strong>Marta Zielińska</strong>
+            <span>Właścicielka trzech kotów</span>
+          </div>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section" aria-labelledby="cta-heading">
+  <div class="cta-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content fade-in">
+      <p class="section-eyebrow light">Nie zwlekaj</p>
+      <h2 class="cta-title" id="cta-heading">Zdrowie Twojego pupila<br>jest naszym <em>priorytetem</em></h2>
+      <p class="cta-desc">Zadzwoń lub zarezerwuj wizytę online. Jesteśmy dostępni 7 dni w tygodniu,<br>w tym w nagłych przypadkach całą dobę.</p>
+      <div class="cta-buttons">
+        <a href="rejestracja.html" class="btn-green">📅 Umów wizytę online</a>
+        <a href="tel:+48713456789" class="btn-outline-white">📞 Zadzwoń: +48 71 345 67 89</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span style="font-size:1.8rem" aria-hidden="true">🐾</span>
+          <div>
+            <span style="font-family:var(--font-display);font-size:1.4rem;color:var(--white);font-weight:600;">VetCare</span>
+            <span style="display:block;font-size:0.6rem;letter-spacing:0.4em;text-transform:uppercase;color:var(--teal-light);">Klinika Weterynaryjna</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Profesjonalna opieka weterynaryjna we Wrocławiu od 2012 roku. Twoje zwierzę jest u nas w dobrych rękach – i łapkach.</p>
+        <nav aria-label="Media społecznościowe">
+          <ul class="social-links">
+            <li>
+              <a href="#" class="social-link" aria-label="Facebook VetCare">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="social-link" aria-label="Instagram VetCare">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="social-link" aria-label="YouTube VetCare">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="footer-col" aria-label="Usługi weterynaryjne">
+        <h4>Usługi</h4>
+        <ul>
+          <li><a href="uslugi.html">Wizyta ogólna</a></li>
+          <li><a href="uslugi.html">Szczepienia</a></li>
+          <li><a href="uslugi.html">Chirurgia</a></li>
+          <li><a href="uslugi.html">Diagnostyka USG/RTG</a></li>
+          <li><a href="uslugi.html">Stomatologia</a></li>
+          <li><a href="uslugi.html">Dermatologia</a></li>
+          <li><a href="uslugi.html">Opieka geriatryczna</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Menu kliniki">
+        <h4>Klinika</h4>
+        <ul>
+          <li><a href="klinika.html">O klinice</a></li>
+          <li><a href="klinika.html#team">Nasz zespół</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="rejestracja.html">Umów wizytę</a></li>
+        </ul>
+      </nav>
+
+      <address class="footer-col footer-contact" style="font-style:normal;">
+        <h4>Kontakt</h4>
+        <ul>
+          <li>📍 ul. Świdnicka 22, 50-068 Wrocław</li>
+          <li>📞 <a href="tel:+48713456789" style="color:rgba(255,255,255,0.55)">+48 71 345 67 89</a></li>
+          <li>✉️ <a href="mailto:kontakt@vetcare.pl" style="color:rgba(255,255,255,0.55)">kontakt@vetcare.pl</a></li>
+          <li>🕐 Pn–Pt: 8:00–20:00</li>
+          <li>🕐 Sob–Nd: 9:00–17:00</li>
+          <li>🚨 Całodobowy dyżur SOS</li>
+        </ul>
+      </address>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 VetCare Klinika Weterynaryjna. Wszelkie prawa zastrzeżone.</p>
+      <nav aria-label="Polityka prywatności">
+        <ul class="footer-links">
+          <li><a href="#">Polityka prywatności</a></li>
+          <li><a href="#">Regulamin</a></li>
+          <li><a href="#">RODO</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia" aria-hidden="true">
+  <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zamknij podgląd">✕</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Poprzednie zdjęcie">‹</button>
+    <img src="" alt="" id="lightboxImg">
+    <p class="lightbox-caption" id="lightboxCaption" aria-live="polite"></p>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Następne zdjęcie">›</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
